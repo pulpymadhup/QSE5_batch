@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let obj1 = {
+            name : "Shubham",
+            age: 24,
+            id: 101,
+            gender: 'M',
+            isPassed : true,
+        }
+        console.log(obj1)
+        console.log(obj1['id'])
+
+        // modifying existing proprty 
+
+        obj1.age =22;
+        console.log(obj1.age);
+
+
+        // deleting existing property
+
+        delete obj1.isPassed;
+        console.log(obj1);
+
+        // undefined non existing property
+
+        console.log(obj1.state)
+    </script>
+</body>
+</html>
