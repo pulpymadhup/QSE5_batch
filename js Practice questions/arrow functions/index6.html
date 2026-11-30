@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Create an arrow function to check whether a given character is a vowel. -->
+     <script>
+        let isVovel = (char) =>{
+            let chartype = "consonent"
+            switch (char){
+                case "a":
+                case "e":
+                case "i":
+                case "o":
+                case "u":
+                    chartype = "vovel"
+                    break;
+            }
+            console.log(`${char} is ${chartype}. `);
+        }
+        isVovel("r");
+     </script>
+</body>
+</html>

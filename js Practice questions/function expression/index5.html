@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Create a function expression that accepts a number and returns its reverse. -->
+     <script>
+        let revFunc = function(num){
+            let rev = 0 ;
+            while(num>0){
+                rev = num%10 +rev*10;
+                num = parseInt(num/10);
+            }
+            return rev;
+        }
+        console.log(revFunc(938648));
+     </script>
+</body>
+</html>

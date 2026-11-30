@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Create a function expression to check whether a number is prime.  -->
+     <script>
+        let isPrimeFunc = function(num){
+            let isPrime = false;
+            if(num == 2) isPrime = true
+            for(let i = 2 ; i<num/2 ; i++){
+                if(num%i==0){
+                    isPrime = false;
+                    break;
+                }
+                else{
+                    isPrime = true;
+                }
+            }
+            if(isPrime){
+                console.log('Prime')
+            }
+            else{
+                 console.log('not Prime')
+            }
+        }
+        isPrimeFunc(18);
+     </script>
+</body>
+</html>

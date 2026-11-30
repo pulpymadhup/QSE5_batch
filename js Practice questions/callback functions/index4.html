@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Create a function calculator() that accepts two numbers and a callback to perform addition. -->
+     <script>
+        let calculator = (num1 , num2 ,callback) =>{
+            return callback(num1,num2);
+        }
+        let sum = (num1,num2)=>{
+            return num1+num2;
+        }
+        let dif = (num1,num2)=>{
+            return num1-num2;
+        }
+        let mul = (num1,num2)=>{
+            return num1*num2;
+        }
+        let div = (num1,num2)=>{
+            return num1/num2;
+        }
+        console.log(calculator(10,5,mul));
+     </script>
+</body>
+</html>

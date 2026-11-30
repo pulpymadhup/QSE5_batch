@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Create a function that accepts a superhero name and a callback function that prints the superhero's message. -->
+     <script>
+        function superhero(name , callback){
+            console.log(`${name} ${callback}`)
+        }
+        function batman(){
+            return 'is hero of Gotham!';
+        }
+        function spiderman(){
+            return 'is hero of queens!';
+        }
+        function superman(){
+            return 'is hero of DC!';
+        }
+        function ironman(){
+            return 'is hero of newyork!';
+        }
+        superhero("ironman",ironman());
+     </script>
+</body>
+</html>
