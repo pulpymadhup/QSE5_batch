@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let emp1 = new Object();
+        console.log(emp1);
+        emp1.ename='Shubham';
+        console.log(emp1);
+        emp1['eId'] = 'GG101';
+        emp1.eCity = 'Banglore';
+        console.log(emp1);
+
+        console.log('----------------variable------------')
+
+        // let searchKey = prompt('Enter search key');
+
+        // console.log(emp1,searchKey)
+        console.log(emp1.eCity);
+        // console.log('with []',emp1[searchKey])
+
+        let stu1 = {
+            "first name" : 'harry',
+            "8Last name" : 'potter',
+        }
+
+        // console.log(stu1.first name)
+        console.log(stu1['first name'])
+        console.log(stu1['8Last name'])
+    </script>
+</body>
+</html>

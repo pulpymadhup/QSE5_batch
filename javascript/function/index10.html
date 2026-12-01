@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function main(n1,n2,superHero){
+            console.log(superHero)
+            console.log("A");
+            console.log(n1+n2);
+            superHero();
+            console.log("B");   
+        }
+        main(2,4,batman);
+        main(5,6,superman);
+        main(1,8, ()=>{console.log('Captain America is coming !!!')});
+
+        function batman(){
+            console.log('Batman is coming !!!');
+        }
+        function superman(){
+            console.log('Batman is coming !!!');
+        }
+        function spiderman(){
+            console.log('Batman is coming !!!');
+        }
+    </script>
+</body>
+</html>
