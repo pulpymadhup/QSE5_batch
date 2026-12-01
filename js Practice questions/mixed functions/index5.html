@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q5. Function returning a multiplication function -->
+     <script>
+        let multiplyby = (num1) =>{
+            return function factor(num2){
+                return num1*num2;
+            }
+        }
+        let double = multiplyby(2);
+        let triple = multiplyby(3);
+
+        console.log(double(6));
+        console.log(triple(6));
+     </script>
+</body>
+</html>

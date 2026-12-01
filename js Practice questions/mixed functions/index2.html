@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 2. Create a function that accepts three numbers and three callback functions for addition, subtraction and multiplication. -->
+     <script>
+        function func1(n1,n2,n3 ,add , sub, mul){
+            console.log(add(n1,n2,n3));
+            console.log(sub(n1,n2,n3));
+            console.log(mul(n1,n2,n3));
+        }
+        function add(n1,n2,n3){
+            return n1+n2+n3;
+        }
+        function sub(n1,n2,n3){
+            return n1-n2-n3;
+        }
+        function mul(n1,n2,n3){
+            return n1*n2*n3;
+        }
+        func1(3,2,1,add,sub,mul);
+     </script>
+</body>
+</html>
