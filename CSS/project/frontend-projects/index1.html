@@ -14,7 +14,7 @@
 
         main {
             margin: 1rem;
-            padding: 1rem;
+            padding: 4rem;
             border: 1px solid black;
         }
 
@@ -119,6 +119,26 @@
             border-radius: 20px;
         }
 
+        /* our clients seection  */
+        .clients{
+            display: flex;
+            flex-flow: row;
+            justify-content: space-between;
+        }
+
+        .clients .client{
+            display: flex;
+            flex-flow: row wrap;
+            text-align: center;
+            align-content: center;
+        }
+
+        .clients .client-1{
+            align-self: stretch;
+            /* width: 1px; */
+            border-right: 1px solid #191919;
+        }
+
     </style>
 </head>
 
@@ -159,6 +179,18 @@
         <br>
         <br>
         <hr>
+        <br>
+        <br>
+        <div class="clients">
+            <div class="client"><h1>Our Clients</h1></div>
+            <div class="client-1"></div>
+            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b57a46cdb0ad27034b_client-03.svg" alt=""></div>
+            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b6e17d1bbfc64baa20_client-02.svg" alt=""></div>
+            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b577db5737da534831_client-01.svg" alt=""></div>
+            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b564bdf4e41a49364c_client-04.svg" alt=""></div>
+            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b57a46cdfcf127034c_client-05.svg" alt=""></div>
+            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b59011170a3ae8e7fc_client-06.svg" alt=""></div>
+        </div>
 
     </main>
 </body>
