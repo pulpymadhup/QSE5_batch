@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- var is function scoped variable  -->
+     <script>
+        let a = 10 ;
+        function main(){
+            var x =1 ;
+        if(x){
+            var x1 = 10;
+            let x2 = 20 ;
+            const x3 = 30;
+            console.log(x1,x2,x3);
+        }
+        console.log(x1);
+        // console.log(x2,x3);
+        }
+        main()
+        // console.log(x1);
+        
+     </script>
+</body>
+</html>

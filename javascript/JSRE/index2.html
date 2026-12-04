@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- global scope  -->
+    <!-- we can access the elements in global scope anywhere inside the code. -->
+    <script>
+        
+        var a = 10;
+        let b = 20;
+
+        console.log(a,b);
+
+        function main(){
+            console.log(a);
+
+            function m1(){
+                console.log("m1 functions starts !");
+            }
+        }
+        main();
+    </script>
+</body>
+</html>
