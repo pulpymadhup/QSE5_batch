@@ -5,11 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <style>
         * {
             margin: 0;
             background-color: #fdfbf5;
-            font-family:  Roboto Mono, sans-serif;
+            font-family: "Raleway", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
         }
 
         main {
@@ -28,14 +35,16 @@
             font-size: larger;
             padding: 10px 15px;
         }
-        .nav .nav-right{
+
+        .nav .nav-right {
             display: flex;
             flex-flow: wrap row;
             align-content: center;
             gap: 2rem;
             align-items: center;
         }
-        .nav .nav-right .item-6 button{
+
+        .nav .nav-right .item-6 button {
             background-color: black;
             color: #fdfbf5;
             border-radius: 10px;
@@ -44,7 +53,8 @@
             height: 2.5rem;
             width: 7rem;
         }
-        .nav .nav-right .item-6 button:hover{
+
+        .nav .nav-right .item-6 button:hover {
             background-color: #fdfbf5;
             color: black;
             border-radius: 10px;
@@ -52,21 +62,24 @@
             font-weight: bold;
             height: 2.5rem;
             width: 7rem;
-        }.nav .nav-right .item-7{
+        }
+
+        .nav .nav-right .item-7 {
             align-self: stretch;
             /* width: 1px; */
             border-right: 1px solid #191919;
         }
+
         .nav .nav-right .item-1:hover,
         .nav .nav-right .item-2:hover,
         .nav .nav-right .item-3:hover,
         .nav .nav-right .item-4:hover,
-        .nav .nav-right .item-5:hover{
+        .nav .nav-right .item-5:hover {
             text-decoration: underline;
         }
-        
+
         .nav .nav-right .item-8 button,
-        .nav .nav-right .item-9 button{
+        .nav .nav-right .item-9 button {
             background-color: #fdfbf5;
             color: black;
             border-radius: 50%;
@@ -75,8 +88,9 @@
             height: 3rem;
             width: 3rem;
         }
+
         .nav .nav-right .item-8 button:hover,
-        .nav .nav-right .item-9 button:hover{
+        .nav .nav-right .item-9 button:hover {
             background-color: black;
             color: #fdfbf5;
             border-radius: 50%;
@@ -88,57 +102,93 @@
 
         /* hero section  */
 
-        .hero{
+        .hero {
             display: flex;
             flex-flow: row wrap;
             gap: 10px;
             padding: 10px;
             justify-content: space-between;
         }
+
         .hero .hero-left,
-        .hero .hero-right{
+        .hero .hero-right {
             display: flex;
             flex-flow: column wrap;
-            gap: 10px;
             flex: 1;
+            align-content: center;
         }
-        .hero .hero-left .heading{
+
+        .hero .hero-left .heading {
             width: 100%;
+            line-height: 150%;
             font-size: 5rem;
-            font-family: Syne,sans-serif;
+            /* font-family: Syne, sans-serif; */
             line-height: 100%;
 
         }
-        .hero .hero-left .description{
+
+        .hero .hero-left .description {
             width: 100%;
-            font-size: 1.25rem;
-            line-height: 150%;
+            margin: 20px 0px;
+            font-size: 1.5rem;
+            line-height: 200%;
+            letter-spacing: 0.125rem;
+            font-weight: lighter;
         }
-        .hero .hero-right video{
-            width: 100%;
-            border-radius: 20px;
+
+        .hero .hero-right video {
+            width: 90%;
+            height: 95%;
+            margin: 10px;
+            border-radius: 30px;
+            object-fit: fill;
         }
 
         /* our clients seection  */
-        .clients{
+        .clients {
             display: flex;
             flex-flow: row;
             justify-content: space-between;
         }
 
-        .clients .client{
+        .clients .client {
             display: flex;
             flex-flow: row wrap;
             text-align: center;
             align-content: center;
         }
+        .clients .client h4{
+            font-weight: lighter;
+            font-size: xx-large;
+        }
 
-        .clients .client-1{
+        .clients .client-1 {
             align-self: stretch;
             /* width: 1px; */
             border-right: 1px solid #191919;
         }
 
+        /* what we do section  */
+
+        .what_we_do{
+            display: flex;
+            flex-flow: row flex;
+        }
+
+        .what_we_do .what_we_do-left{
+            display: flex;
+            flex: 1;
+        }
+        .what_we_do .what_we_do-center{
+            display: flex;
+            flex: 1;
+            align-self: stretch;
+            border-right: 1px solid #191919;
+        }
+        .what_we_do .what_we_do-right{
+            display: flex;
+            flex: 5;
+        }
     </style>
 </head>
 
@@ -170,10 +220,11 @@
         <div class="hero">
             <div class="hero-left">
                 <div class="heading">We are a digital agency from Lisbon.</div>
-                <div class="description">Elevating brands through creative digital solutions, proudly representing Lisbon's vibrant innovation.</div>
+                <div class="description">Elevating brands through creative <br> digital solutions, proudly representing
+                    Lisbon's vibrant innovation.</div>
             </div>
             <div class="hero-right">
-                <video src="https://www.pexels.com/download/video/18069234/" alt="" height="400" muted autoplay loop>
+                <video src="https://www.pexels.com/download/video/18069234/" alt="" height="380" muted autoplay loop>
             </div>
         </div>
         <br>
@@ -182,16 +233,36 @@
         <br>
         <br>
         <div class="clients">
-            <div class="client"><h1>Our Clients</h1></div>
+            <div class="client">
+                <h4>Our Clients</h4>
+            </div>
             <div class="client-1"></div>
-            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b57a46cdb0ad27034b_client-03.svg" alt=""></div>
-            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b6e17d1bbfc64baa20_client-02.svg" alt=""></div>
-            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b577db5737da534831_client-01.svg" alt=""></div>
-            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b564bdf4e41a49364c_client-04.svg" alt=""></div>
-            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b57a46cdfcf127034c_client-05.svg" alt=""></div>
-            <div class="client"><img src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b59011170a3ae8e7fc_client-06.svg" alt=""></div>
+            <div class="client"><img
+                    src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b57a46cdb0ad27034b_client-03.svg"
+                    alt=""></div>
+            <div class="client"><img
+                    src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b6e17d1bbfc64baa20_client-02.svg"
+                    alt=""></div>
+            <div class="client"><img
+                    src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b577db5737da534831_client-01.svg"
+                    alt=""></div>
+            <div class="client"><img
+                    src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b564bdf4e41a49364c_client-04.svg"
+                    alt=""></div>
+            <div class="client"><img
+                    src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b57a46cdfcf127034c_client-05.svg"
+                    alt=""></div>
+            <div class="client"><img
+                    src="https://cdn.prod.website-files.com/63661389dd2417f19a0d89d3/6368b9b59011170a3ae8e7fc_client-06.svg"
+                    alt=""></div>
         </div>
-
+        <div class="what_we_do">
+            <div class="what_we_do-left">
+                <h4>What we do </h4>
+            </div>
+            <div class="what_we_do-center"></div>
+            <div class="what_we_do-right"></div>
+        </div>
     </main>
 </body>
 
