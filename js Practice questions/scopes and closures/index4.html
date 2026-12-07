@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q14. Function factory
+        Create a function createGreeting().
+
+        Requirements:
+        - Accept a name.
+        - Return a function.
+        - Returned function accepts a greeting message.
+        - Print the greeting with the stored name. -->
+    <script>
+        let createFunction = function(name){
+            return function inner(message){
+                console.log(`${message}!! ${name}`);
+            }
+        }
+        let greeting1 = createFunction('shubham');
+        let greeting2 = createFunction('Rahul')
+        greeting1('wlcome');
+        greeting2("good morning");
+    </script>
+</body>
+</html>

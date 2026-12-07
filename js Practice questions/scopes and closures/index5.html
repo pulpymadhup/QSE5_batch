@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Q15. Fix the code
+    function createCounters() {
+    let counters = [];
+
+    for (var i = 0; i < 3; i++) {
+        counters.push(function() {
+            return i;
+        });
+    }
+
+    return counters;
+}
+
+let result = createCounters();
+
+console.log(result[0]());
+console.log(result[1]());
+console.log(result[2]()); -->
+
+    <script>
+        function createCounters() {
+            let counters = [];
+
+            for (var i = 0; i < 3; i++) {
+                counters.push(function () {
+                    return i;
+                });
+            }
+
+            return counters;
+        }
+
+        let result = createCounters();
+
+        console.log(result[0]());
+        console.log(result[1]());
+        console.log(result[2]());
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q11. Create a private variable
+            Create a function bankAccount().
+
+            Requirements:
+            - Initial balance should be 1000.
+            - Return three methods: deposit(), withdraw() and checkBalance().
+            - Balance must not be directly accessible from outside.
+            - Withdrawal should not be allowed if balance is insufficient. -->
+    <script>
+        let bankAccount = () =>{
+            let balance = 0 ;
+            function deposit(value){
+                balance+=value;
+                console.log(`${value} is added to your account ,new balance is ${balance}`);
+            }
+            function withdrawl(value){
+                if(balance<value){
+                    console.log("Insufficientr balance !");
+                }
+                else{
+                    balance=balance-value
+                    console.log(`Amount credited new balance : ${balance}`)
+                }
+            }
+            function checkBalance(){
+                console.log(`Balance: ${balance}`);
+            }
+            return {deposit , withdrawl , checkBalance }
+        }
+        let transaction = bankAccount();
+        transaction.deposit(500);
+        transaction.withdrawl(25);
+        transaction.checkBalance()
+
+    
+    </script>
+</body>
+</html>

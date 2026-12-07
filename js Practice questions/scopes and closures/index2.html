@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q8. Modify the closure
+             Create a function createMultiplier().
+
+             Requirements:
+             - Accept a number as an argument.
+             - Return an inner function.
+             - Inner function accepts another number.
+             - Multiply both numbers and return the result. -->
+    <script>
+        function createMultiplier(num1){
+            return function inner(num2){
+                
+                console.log(num1*num2);
+            }
+        }
+        let mult = createMultiplier(8);
+        mult(5);
+        mult(6);
+        mult(9);
+    </script>
+</body>
+</html>

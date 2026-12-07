@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q16. Closure-based password checker
+          Build a function createPasswordChecker().
+
+          Requirements:
+          - Store a password privately.
+          - Return a function that accepts a password.
+          - If the password matches, print "Access Granted".
+          - Otherwise print "Access Denied".
+          - Password must not be accessible directly from outside. -->
+    <script>
+        function createPasswardChecker(){
+            let passward = 'Shubham@1234';
+            return function inner(pass){
+                if(pass === passward){
+                    console.log('Access allowed')
+                }
+                else{
+                    console.log('Access denied !!')
+                }
+            }
+        }
+        let check =createPasswardChecker()
+        check('fghdsu79');
+        check('Shubham@1234')
+    </script>
+</body>
+</html>

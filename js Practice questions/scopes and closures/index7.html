@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q17. Advanced counter
+         Create a function counter() with the following methods:
+         - increment() – increase count by 1.
+         - decrement() – decrease count by 1.
+         - reset() – reset count to 0.
+         - getValue() – return current count.
+         Do not use global variables. -->
+    <script>
+        function counter(){
+            let count = 0;
+            function increase(){
+                count++;
+            }
+            function decrease(){
+                count--;
+            }
+            function reset(){
+                count = 0;
+            }
+            function getValue(){
+                console.log(count);
+            }
+            return {increase , decrease ,reset ,getValue}
+        }
+        let operation = counter();
+        operation.increase();
+        operation.increase();
+        operation.increase();
+        operation.increase();
+        operation.decrease();
+        operation.decrease();
+        operation.getValue();
+        operation.reset();
+        operation.getValue();
+
+    </script>
+</body>
+</html>
