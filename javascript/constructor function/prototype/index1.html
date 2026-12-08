@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function User (){
+
+        // }
+
+        // User.prototype.greet = function(){
+
+        //     console.log("welcome !");
+        // }
+
+        // const obj1 = new User("sundari");
+        // const obj2 = new User("Tinku");
+
+        // obj1.greet();
+        // obj2.greet();
+
+        // console.log(obj1.greet === obj2.greet)
+
+        // crete one construstor call pizza ,add properies : name, size, toppings and define a method that is order .
+
+        function Pizza(x,y,z){
+            this.name = x;
+            this.size = y;
+            this.toppings = z
+        }
+
+        const p1 = new Pizza('margerita','small','cheese burst');
+        const p2 = new Pizza('peporoni' , 'large', 'mushroom')
+
+        Pizza.prototype.order = function(){
+            console.log(`${ this.name} pizza of size ${p1.size} with topping ${this.toppings} order is placed!`)
+        }
+
+        p1.order();
+        p2.order();
+    </script>
+</body>
+</html>
