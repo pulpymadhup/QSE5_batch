@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q4. Rectangle Calculator
+
+       Create a constructor function Rectangle with:
+       - length
+       - breadth
+       Add two methods:
+       - calculateArea()
+       - calculatePerimeter()
+       Formula:
+       - Area = length × breadth
+       - Perimeter = 2 × (length + breadth) -->
+<script>
+    function Rectangle(len,breadth){
+        this.len = len;
+        this.breadth=breadth;
+    }
+    let r1 = new Rectangle(4,5);
+    let r2 = new Rectangle(6,7);
+
+    Rectangle.prototype.calculateArea = function(){
+        console.log(`Area of rectangle is : ${this.len*this.breadth}`)
+    }
+    Rectangle.prototype.calculatePerimeter = function(){
+        console.log(`Area of rectangle is : ${2*(this.len + this.breadth)}`);
+    }
+    r1.calculateArea();
+    r2.calculatePerimeter();
+
+</script>
+</body>
+</html>

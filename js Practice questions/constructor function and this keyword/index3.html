@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q3. Employee Salary
+
+         Create an Employee constructor with:
+         - name
+         - salary
+         - department
+         Add a method showSalary() inside the constructor that prints:
+
+         Rahul works in IT department and earns ₹30000. -->
+<script>
+    function Employee(name,salary,department){
+        this.name = name;
+        this.salary = salary;
+        this.department = department;
+    }
+
+    let e1= new Employee('shubham',100000,'IT');
+    let e2 =new Employee('aditya',50000,'Management');
+    let e3 = new Employee('jhose',30000,'sales');
+
+    Employee.prototype.showSalary= function(){
+        console.log(`${this.name} works in ${this.department} department and earns $${this.salary}.`)
+    }
+
+    e1.showSalary();
+    e2.showSalary();
+    e3.showSalary();
+</script>
+</body>
+</html>

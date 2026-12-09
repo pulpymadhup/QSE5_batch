@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q2. Mobile Constructor
+
+        Create a constructor function Mobile with:
+        - brand
+        - model
+        - price
+        Create two mobile objects and display their information. -->
+    <script>
+        function Mobile(brand,model,price){
+            this.brand=brand;
+            this.model=model;
+            this.price=price;
+        }
+
+        let m1 = new Mobile('samsung','a15',500000);
+        let m2 = new Mobile('Apple','M2',75000);
+        let m3 = new Mobile('Redmi','M31',55555)
+
+        Mobile.prototype.info = function(){
+            console.log(`The phone ${this.brand} of model ${this.model} has a price of ${this.price}.`);
+        }
+
+        m1.info();
+        m2.info();
+        m3.info();
+    </script>
+</body>
+</html>

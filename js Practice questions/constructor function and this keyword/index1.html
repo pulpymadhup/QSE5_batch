@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q1. Student Constructor
+        Create a constructor function called Student with:
+        - name
+        - age
+        - course
+        Create three student objects using new and print their details. -->
+<script>
+    function Student(sname,age,course){
+        this.name = sname;
+        this.age = age;
+        this.course = course;
+    }
+    const s1 = new Student('Shubham','23','Mern');
+    const s2 = new Student('Arnold','77','Java');
+    const s3 = new Student('kevin', '45','Python');
+
+    Student.prototype.studentInfo = function(){
+        console.log(`${this.name} is enrolled in the ${this.course} and his age is ${this.age}.`);
+    }
+    s1.studentInfo();
+    s2.studentInfo();
+    s3.studentInfo();
+</script>
+</body>
+</html>
