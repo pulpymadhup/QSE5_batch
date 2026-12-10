@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- scope chaining -->
+    <script>
+        function outer(){
+            let a = 10;
+            function inner1(){
+                let a = 5;
+                function inner2(){
+                    let a =7;
+                    function inner3(){
+                        // let a =2;
+                        console.log(a);
+                    }
+                    inner3()
+                }
+                inner2()
+            }
+            inner1()
+        }
+        outer()
+        
+    </script>
+</body>
+</html>
