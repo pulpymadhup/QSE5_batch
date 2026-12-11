@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- strict mode -->
+    <script>
+        // "use strict"
+        function add(a,b,b){
+            console.log(a+b);
+        }
+        add(10,20,30);
+        function test(){
+            console.log('test function declaration.',this);
+            let x = () =>{
+                console.log('x arrow function inside test fn',this);
+            }
+            x();
+        }
+        test();
+
+        // this keywords inside arrow function takes reference from it's parent for the value of this keword . 
+    </script>
+</body>
+</html>
