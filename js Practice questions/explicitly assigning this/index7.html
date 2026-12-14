@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Q10. Reusable Login Function
+
+          Create three objects:
+          let user1 = {
+              username: "shubham",
+              role: "admin"
+          };
+
+          let user2 = {
+              username: "rahul",
+              role: "user"
+          };
+
+          let user3 = {
+              username: "kunal",
+              role: "manager"
+          };
+
+
+          Create a function login(message, platform).
+
+          Use bind() to create three separate functions, one for each user.
+
+          Each function should remember its respective user. -->
+    <script>
+        let user1 = {
+            username: "shubham",
+            role: "admin"
+        };
+
+        let user2 = {
+            username: "rahul",
+            role: "user"
+        };
+
+        let user3 = {
+            username: "kunal",
+            role: "manager"
+        };
+
+        let login = function(platform){
+            console.log(`Hello! ${this.username} welcome for the ${this.role} role on the platform ${platform}. `)
+        }
+
+        let func1 = login.bind(user1);
+        func1("google");
+
+        let func2 = login.bind(user2);
+        func2("amazon");
+
+        let func3 = login.bind(user3);
+        func3("Netflix")
+    </script>
+</body>
+
+</html>

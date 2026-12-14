@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q3. Use apply()
+
+          Create an object:
+          let product = {
+              name: "Laptop",
+              price: 50000
+          };
+
+
+          Create a function calculateDiscount(discount, tax).
+
+          Requirements:
+          - Use this.price to access the product price.
+          - Calculate the discounted price.
+          - Add tax to the discounted price.
+          - Invoke the function using apply(). -->
+    <script>
+        let product = {
+              name: "Laptop",
+              price: 50000
+          };
+        let calculateDiscount = function(discount , tax){
+            let actualPrice = this.price - discount + tax ;
+
+            console.log(`The ${this.name} is of price ${this.price} and after all taxes and discount it will cost ${actualPrice}.`)
+        }
+
+        calculateDiscount.apply(product ,[50 , 500] );
+    </script>
+</body>
+</html>

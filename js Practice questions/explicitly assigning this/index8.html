@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q16. Function Borrowing
+
+         Create two objects:
+         let person1 = {
+             firstName: "Shubham",
+             lastName: "Kumar"
+         };
+
+         let person2 = {
+             firstName: "Rahul",
+             lastName: "Sharma"
+         };
+
+
+         Create a function getFullName().
+
+         Requirements:
+         - Do not duplicate the function inside both objects.
+         - Borrow the function using call().
+         - Print the full name of both people. -->
+    <script>
+         let person1 = {
+             firstName: "Shubham",
+             lastName: "Kumar"
+         };
+
+         let person2 = {
+             firstName: "Rahul",
+             lastName: "Sharma"
+         };
+         let getFullName = function(){
+            console.log(`${this.firstName} ${this.lastName}`);
+         }
+
+         getFullName.call(person1);
+         getFullName.call(person2);
+         
+    </script>
+</body>
+</html>

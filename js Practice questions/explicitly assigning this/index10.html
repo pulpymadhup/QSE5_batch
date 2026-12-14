@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q20. Final Challenge – Course Management System
+
+               Create three student objects containing:
+               - name
+               - id
+               - course
+               - duration
+               - fees
+               - isCompleted
+               Create three functions:
+               1. displayDetails()
+               2. calculateFees(discount)
+               3. generateCertificate(certificateId)
+               Requirements:
+               - Use call() to display details.
+               - Use apply() to calculate fees.
+               - Use bind() to create individual certificate-generating functions.
+               - A certificate should only be generated if isCompleted is true.
+               - Reuse the same functions for all three student objects. -->
+    <script>
+        let student1 = {
+            name : 'Shubham',
+            id : 101,
+            course : "MERN",
+            duration : 6,
+            fee : 30000,
+            isCompleted : true
+        }
+
+        let student2 = {
+            name : 'Mukesh',
+            id : 102,
+            course : "Python",
+            duration : 7,
+            fee : 40000,
+            isCompleted : false
+        }
+
+        let student3 = {
+            name : 'Gian',
+            id : 103,
+            course : "JAVA",
+            duration : 8,
+            fee : 70000,
+            isCompleted : true
+        }
+
+        let displayDetails = function(){
+            console.log(`Student Details ->
+            Name : ${this.name}
+            Id : ${this.id}
+            Course : ${this.course}
+            duration : ${this.duration}
+            fee : ${this.fee}
+            isCompleted : ${this.isCompleted}`)
+        }
+
+        let calculateFees = function(discount){
+            console.log(`Fee for the course ${this.course} has be discounted for the student ${this.name} and the discounted price is ${this.fee-discount}`);
+        }
+
+        let generateCertificate = function(certificateId){
+            console.log(`conglarulations ! ${this.name} you have completed your course in ${this.course} in ${this.duration} months, Here is your completion certification with id ${certificateId}`)
+        }
+        displayDetails.call(student1)
+        calculateFees.apply(student2 ,[5000]);
+
+        let func1 = generateCertificate.bind(student3);
+        func1(10045789);
+    </script>
+</body>
+</html>

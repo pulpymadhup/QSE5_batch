@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q2. Use call()
+
+        Create two objects:
+        - employee1: name, salary, department.
+        - employee2: name, salary, department.
+        Create a function displayDetails() that prints the employee details.
+
+        Call the function for both employees using call(). -->
+<script>
+    let employee1 ={
+        name : 'shubham',
+        salary : 500000,
+        department : 'IT',
+    }
+    let employee2 ={
+        name : 'Ankit',
+        salary : 400000,
+        department : 'Marketing',
+    }
+
+    let displayDetails = function(){
+        console.log(`${this.name} works in the ${this.department} department and has a salary of $ ${this.salary}.`);
+    }
+
+    displayDetails.call(employee1);
+    displayDetails.call(employee2);
+
+</script>
+</body>
+</html>

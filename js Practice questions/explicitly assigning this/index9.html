@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q19. Multiple Objects, One Function
+
+              Create a function calculateSalary(bonus, deductions).
+
+              Create three employee objects with different salaries.
+
+              Use:
+              - call() for employee 1.
+              - apply() for employee 2.
+              - bind() for employee 3.
+              Calculate their final salaries. -->
+    <script>
+        let emp1 = {
+            name : 'Shubham',
+            salary : 50000,
+        }
+        let emp2 = {
+            name : 'Shelly',
+            salary : 30000
+        }
+        let emp3 = {
+            name : 'Mohit',
+            salary : 20000
+        }
+
+        let calculateSalary = function(bonus, deduction){
+            let totalsal = this.salary+bonus-deduction;
+            console.log(`The Employee ${this.name} has a salary of ${totalsal} rupees.`);
+        }
+
+        calculateSalary.call(emp1,5000,1200);
+        calculateSalary.apply(emp2,[2000,1500]);
+        let func1 = calculateSalary.bind(emp3);
+        func1(5000,1100);
+    </script>
+</body>
+</html>

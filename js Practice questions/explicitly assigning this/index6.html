@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q9. Bank Account
+
+         Create two objects:
+         let account1 = {
+             holder: "Shubham",
+             balance: 50000
+         };
+
+         let account2 = {
+             holder: "Rahul",
+             balance: 20000
+         };
+
+
+         Create a function withdraw(amount).
+
+         Requirements:
+         - Check whether sufficient balance exists.
+         - Deduct the amount.
+         - Print the remaining balance.
+         - Use call() for account1 and apply() for account2. -->
+    <script>
+        let account1 = {
+             holder: "Shubham",
+             balance: 50000
+         };
+
+         let account2 = {
+             holder: "Rahul",
+             balance: 20000
+         };
+
+         let withdraw = function(amount){
+            if(amount <=this.balance){
+                console.log(`Account holder's Name : ${this.holder}
+                Initial balance : ${this.balance}
+                Amount deducted : ${amount}
+                remaining balance : ${this.balance - amount};`)
+            }
+            else{
+                console.log("Insufficient balance!!");
+            }
+         }
+
+         withdraw.call(account1 , 30000);
+         withdraw.apply(account2,[25000]);
+    </script>
+</body>
+</html>

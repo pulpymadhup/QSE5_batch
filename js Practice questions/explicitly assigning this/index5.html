@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Requirements:
+        1. Use bind() to permanently bind shop as this.
+        2. Pre-fill the GST argument with 18.
+        3. Create a new function.
+        4. Pass price and quantity later.
+        5. Calculate the final bill. -->
+    <script>
+        let shop = {
+            shopName: "Smart Store"
+        };
+        function calculateBill(gst,price,quantity) {
+            console.log(`Bill ditails:
+            Shop Name : ${this.shopName}
+            PRice : ${price}
+            quantity : ${quantity}
+            gst : ${gst}
+            
+            The Bill for the shop ${this.shopName} will be ${price*quantity} inclusive of gst and including gst will be ${price*quantity +(gst/100*price*quantity)}.`)
+        }
+
+        let func1 = calculateBill.bind(shop,18);
+        func1(1000,10);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Create a function checkout(discount, deliveryCharge).
+
+       Calculate the final payable amount.
+
+       Requirements:
+       - Apply discount in percentage.
+       - Add delivery charges.
+       - Use apply() to invoke the function. -->
+    <script>
+        let cart = {
+            username: "Shubham",
+            totalAmount: 5000
+        };
+
+        let checkout = function(discount,deliveryCharge){
+            let payableAmount = this.totalAmount - (this.totalAmount*discount/100) + deliveryCharge;
+            console.log(`The customer ${this.username}'s total amount value is ${this.totalAmount} and payable amount is ${payableAmount}.`)
+        }
+
+        checkout.apply(cart , [10,50]);
+    </script>
+</body>
+
+</html>
