@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Normal this key word implementation (function repetition ) -->
+    <script>
+        let s1 = {
+            name: "shubham",
+            id : 101,
+            course : "MERN",
+            getCertificate : function(e){
+                console.log(`${this.name} id : ${this.id} has completed the ${this.course} in ${e} months.`)
+            }
+        }
+        let s2 = {
+            name: "Arun",
+            id : 102,
+            course : "java",
+            getCertificate : function(e){
+                console.log(`${this.name} id : ${this.id} has completed the ${this.course} in ${e} months.`)
+            }
+        }
+        let s3 = {
+            name: "kunal",
+            id : 103,
+            course : "python",
+            getCertificate : function(e){
+                console.log(`${this.name} id : ${this.id} has completed the ${this.course} in ${e} months.`)
+            }
+        }
+        s1.getCertificate(12);
+        s2.getCertificate(4);
+        s3.getCertificate(6);
+    </script>
+</body>
+</html>

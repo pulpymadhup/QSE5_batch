@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- this keyword explicit declaration using fn methods (bind()) -->
+    <script>
+        
+     
+        let s1 = {
+            name: "shubham",
+            id : 101,
+            course : "MERN",
+            isCompleted : false,
+           
+        }
+        let s2 = {
+            name: "Arun",
+            id : 102,
+            course : "java",
+            isCompleted : true,
+        }
+        let s3 = {
+            name: "kunal",
+            id : 103,
+            course : "python",
+            isCompleted : true,
+        }
+
+        let getCertificate = function(duration, a ,b){
+            console.log(this,a,b)
+            if(this.isCompleted){
+                console.log(`${this.name} id : ${this.id} has completed the ${this.course} in ${duration} months.`)
+            }
+            else{
+                console.log(`sorry to hear that you did not completed your ${this.course} course of duration ${duration} months.`)
+            }    
+            }
+
+        let fn1 = getCertificate.bind(s3,6,20,30);
+        let fn2 = getCertificate.bind(s1,4,20,30);
+
+        fn1();
+        fn2();
+    
+    </script>
+</body>
+</html>
