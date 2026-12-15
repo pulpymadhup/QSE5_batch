@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function m1(...n){
+            console.log(n);
+            let sum = 0 ;
+            for(let i = 0 ;i<n.length ;i++){
+                sum+=n[i];
+            }
+            console.log(sum);
+        }
+        m1(1,2,3,2,4)
+
+        let func1 = (x1,x2,...n)=>{
+            console.log(n);
+            let sum = 0 ;
+            for(let i = 0 ;i<n.length ;i++){
+                sum+=n[i];
+            }
+            console.log(sum);
+        }
+        func1(6,7,8,9)
+    </script>
+</body>
+</html>
