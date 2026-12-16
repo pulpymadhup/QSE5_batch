@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q13 (3 marks)
+
+             Create an object named employee with these properties:
+             - name
+             - age
+             - department
+             - salary
+             Perform the following operations:
+             1. Access the name using dot notation.
+             2. Access salary using bracket notation.
+             3. Add a new property called company.
+             4. Update the salary.
+             5. Delete the age property.
+             Write the complete code. -->
+    <script>
+        let emp = {
+            name : 'Shubham',
+            age : 23,
+            department : "IT",
+            salary : 50000,
+        }
+        let epmname = emp.name;
+        let empSalary = emp["salary"];
+        emp.company = 'Google';
+        emp.salary = 70000;
+        delete emp.age;
+        console.log(emp)
+
+    </script>
+</body>
+</html>

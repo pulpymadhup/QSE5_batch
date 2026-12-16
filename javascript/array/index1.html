@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("------------------- Array literals ----------------------");
+        let a1 = [10,20,30,40,50,{name:'Shubham'}];
+        console.log(a1);
+        console.log(a1[0]);
+        console.log(a1[1]);
+        console.log(a1[a1.length-1])
+
+        a1[1] = 200;
+        console.log(a1);
+        console.log(a1.length);
+        console.log(a1.length-1);
+
+        console.log('--------------------Array constructors -------------------')
+
+        let a2 = new Array();
+        console.log(a2);
+
+        a2[0] = 'Sam';
+        a2[1] = 123;
+        a2[2] = 'shubham';
+
+        console.log(a2)
+
+        let a3 = new Array(10,20,30,40);
+        console.log(a3)
+ 
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q10 – Practical coding (4 marks)
+
+           Write a JavaScript program using closures to create a counter.
+
+           Requirements:
+           1. Initial count should be 0.
+           2. Create an increment function.
+           3. Create a decrement function.
+           4. Create a function to display the current count.
+           5. The count variable should not be directly accessible from outside.
+           Important: Don't use a global variable for the counter. -->
+
+    <script>
+        let counter = function(){
+            let count = 0;
+            function increment(){
+                count++
+                console.log(count);
+            }
+            function decrement(){
+                count--;
+                console.log(count);
+            }
+            function display(){
+                console.log(count);
+            }
+
+            return {increment , decrement , display}
+        }
+
+        let result = counter();
+        result.increment();
+        result.increment();
+        result.increment()
+        result.increment()
+        result.display()
+        result.decrement()
+        result.decrement()
+        result.decrement()
+        result.display()
+
+        
+    </script>
+</body>
+</html>
