@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q15 – Constructor function and prototype (4 marks)
+               Now let's test practical object-oriented JavaScript.
+
+               Create a constructor function named Student.
+
+               Requirements:
+               1. Accept name, age and course as arguments.
+               2. Assign these values using this.
+               3. Create three student objects.
+               4. Add a method called studentInfo() using the prototype.
+               5. Display the information of all three students. -->
+    <script>
+        function Student(name , age , course){
+            this.name = name;
+            this.age = age ;
+            this.course = course;
+        }
+        let s1 = new Student('shubham',23,'MERN');
+        let s2 = new Student('Ben',34,'java');
+        let s3 = new Student('zade',27,'Python');
+
+        Student.prototype.studentInfo = function(){
+            console.log(`The student ${this.name} of age ${this.age} took the course of ${this.course}.`)
+        }
+        s1.studentInfo();
+        s2.studentInfo();
+        s3.studentInfo();
+    </script>
+</body>
+</html>
