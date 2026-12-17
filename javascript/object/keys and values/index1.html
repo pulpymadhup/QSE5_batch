@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let o1 = {
+            sname : 'SHubham',
+            eId : 101,
+            design : 'CEO',
+            YOE : '20 years'
+        }
+        console.log(o1.sname);
+        console.log(o1['course']);
+
+        let objKeys = Object.keys(o1);
+        console.log(objKeys);
+
+        console.log(Object.keys(o1));
+
+        for(let keys of objKeys){
+            console.log(o1[keys]);
+        }
+
+        console.log('-----values __------')
+
+        let o1Values = Object.values(o1);
+        console.log(o1Values)
+    </script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let o1 = {
+            sname : 'SHubham',
+            eId : 101,
+            design : 'CEO',
+            YOE : '20 years'
+        } 
+        console.log('-----------Object.entries------------');
+
+        let o1Entries = Object.entries(o1);
+        console.log(o1Entries);
+
+        console.log('-----------Object.fromEntries----------');
+
+        let entries = [
+            ['sname','Shubham'],
+            ['sid',101],
+            ['designition','CEO']
+        ]
+
+        let e1 = Object.fromEntries(entries);
+        console.log(e1);
+
+        console.log('------------Object.assign()----------------');
+
+        let n1 = {
+            name:'Shubham',
+            age :23,
+            city :'Banglore' 
+        }
+        let  n2 = {
+            city : 'Pune'
+        }
+        let n3 = {
+            designation : 'CEO',
+            YOE : 10
+        }
+        console.log(n1)
+
+        let result =  Object.assign(n1,n2,n3);
+        console.log(Object.assign(n1,n2,n3))
+        console.log(result)
+        console.log(n1)
+
+        console.log(n1 == result); // same object reference 
+
+        let result1 = Object.assign({},n1,n2,n3);
+        console.log(result1);
+        console.log(n1 ==result1) //new Object 
+
+        console.log("-------------Object.freeze()------------------------")
+
+        let f1 ={
+            name :'Avhinav',
+            age: 98
+        }
+        Object.freeze(f1);
+
+        delete f1.name;
+        f1.age = 10;
+        f1.city = 'blr';
+        console.log(f1)
+
+        console.log("---------------Object.seal()---------------------------");
+
+        let s1 = {
+            name : "Vishnu",
+            age : 88,
+        }
+        Object.seal(s1);
+
+        delete s1.name;
+        s1.name = 'Prabhu';
+        s1.city = 'blr';
+
+        console.log(s1)
+        console.log(Object.isSealed(s1));
+
+        console.log('------------------------Object.hasOwn---------------------');
+
+        console.log(Object.hasOwn(s1,'name'));
+        console.log(Object.hasOwn(f1,'salary'))
+    </script>
+</body>
+</html>
