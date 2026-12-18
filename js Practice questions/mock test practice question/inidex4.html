@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Q18 – Bank Account Constructor (5 marks)
+            This question uses constructor functions and methods, which you've already practised.
+
+            Create a constructor function called BankAccount.
+
+            Requirements:
+            1. Properties: accountHolder and balance.
+            2. Method deposit(amount) to increase the balance.
+            3. Method withdraw(amount) to decrease the balance.
+            4. Method checkBalance() to display the current balance.
+            5. Create two bank account objects and perform transactions. -->
+    <script>
+        let BankAccount = function(customerName ,balance){
+            this.customerName = customerName;
+            this.balance = balance
+            function withdraw(amount){
+                if(amount<=balance){
+                    balance-=amount;
+                    console.log(`Bank statement:
+                    Withdrawl Amount: ${amount}
+                    Balance : ${this.balance} `)
+                }
+                else{
+                    console.log(`Insufficient balance !`);
+                }
+            }
+            function deposit(amount){
+                balance+=amount;
+                console.log(`Bank Statement:
+                Deposit Amount:${amount}
+                Balance : ${balance}`)
+            }
+            function checkBalance(){
+                console.log(`Balance : ${this.balance}`)
+            }
+            return {deposit,withdraw,checkBalance}
+        }
+
+        let c1 = new BankAccount('Shubham',500000);
+        let c2 = new BankAccount('Ankit',20000);
+
+        c1.deposit(20000)
+
+
+    </script>
+</body>
+</html>

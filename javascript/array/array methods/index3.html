@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         console.log('------------------- arr.splice() ---------------------');
+
+        let arr = [2,3,4,5,6,7];
+
+        let x = arr.splice(1,2);
+        console.log(x);
+        console.log(arr);
+
+        let y = arr.splice(1);
+        console.log(y);
+        console.log(arr)
+
+        let z = arr.splice(1,1,40,50,60);
+        console.log(z);
+        console.log(arr)
+
+        let m = ['Shubham','Rajesh','Abhishek'];
+
+        let a = m.splice(1,0,'Shelly')
+
+        console.log(m);
+    </script>
+</body>
+</html>
