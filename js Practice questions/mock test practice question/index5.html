@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Next: Q21 – Practical implementation (4 marks)
+         Complete this program:
+         let product = {
+             name: "Laptop",
+             price: 50000
+         };
+
+         function displayProduct(discount, tax) {
+             console.log(this.name);
+             console.log(this.price);
+             console.log(discount);
+             console.log(tax);
+         }
+
+
+         Requirements:
+         1. Use call() to execute the function.
+         2. Use apply() to execute the function.
+         3. Use bind() to create a new function.
+         4. Execute the newly created function. -->
+    <script>
+         let product = {
+             name: "Laptop",
+             price: 50000
+         };
+
+         function displayProduct(discount, tax) {
+             console.log(this.name);
+             console.log(this.price);
+             console.log(discount);
+             console.log(tax);
+         }
+         displayProduct.call(product,5000,1200);
+         displayProduct.apply(product,[100,200]);
+         let val = displayProduct.bind(product);
+         val(300,480);
+    </script>
+</body>
+</html>

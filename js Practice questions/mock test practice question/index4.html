@@ -18,13 +18,16 @@
             4. Method checkBalance() to display the current balance.
             5. Create two bank account objects and perform transactions. -->
     <script>
-        let BankAccount = function(customerName ,balance){
+         function BankAccount(customerName ,balance){
             this.customerName = customerName;
             this.balance = balance
-            function withdraw(amount){
-                if(amount<=balance){
-                    balance-=amount;
+        }
+
+        BankAccount.prototype.withdraw = function(amount){
+                if(amount<=this.balance){
+                    this.balance-=amount;
                     console.log(`Bank statement:
+                    Account holder : ${this.customerName}
                     Withdrawl Amount: ${amount}
                     Balance : ${this.balance} `)
                 }
@@ -32,22 +35,25 @@
                     console.log(`Insufficient balance !`);
                 }
             }
-            function deposit(amount){
-                balance+=amount;
+        BankAccount.prototype.deposit = function(amount){
+                this.balance+=amount;
                 console.log(`Bank Statement:
                 Deposit Amount:${amount}
-                Balance : ${balance}`)
+                Balance : ${this.balance}`)
+            } 
+
+        BankAccount.prototype.checkBalance = function(){
+                console.log(`Bank Statement : 
+                Account holder : ${this.customerName}
+                Balance : ${this.balance}`)
             }
-            function checkBalance(){
-                console.log(`Balance : ${this.balance}`)
-            }
-            return {deposit,withdraw,checkBalance}
-        }
 
         let c1 = new BankAccount('Shubham',500000);
         let c2 = new BankAccount('Ankit',20000);
 
         c1.deposit(20000)
+        c2.withdraw(120)
+        c1.withdraw(240)
 
 
     </script>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Q25 – Final question (8 marks)
+Find and correct the errors in this program:
+function Employee(name, salary) {
+    name = this.name;
+    salary = this.salary;
+}
+
+Employee.prototype.display = function() {
+    console.log("Name: " + name);
+    console.log("Salary: " + salary);
+};
+
+let emp1 = Employee("Shubham", 50000);
+
+emp1.display();
+
+
+Your corrected program must:
+1. Properly initialize the object.
+2. Use the constructor correctly.
+3. Use prototype to define the method.
+4. Display employee details without errors. -->
+    <script>
+        function Employee(name, salary) {
+            this.name = name;
+            this.salary = salary;
+        }
+
+        Employee.prototype.display = function () {
+            console.log("Name: " + this.name);
+            console.log("Salary: " + this.salary);
+        };
+
+        let emp1 =new Employee("Shubham", 50000);
+
+        emp1.display();
+    </script>
+</body>
+
+</html>
