@@ -18,13 +18,13 @@
             {
                 id:6,
                 name:'Max',
-                grade : 86,
+                grade : 76,
                 gender :'female'
             },
             {
                 id:11,
                 name:'Harry',
-                grade : 86,
+                grade : 96,
                 gender :'male'
             },
             {
@@ -36,10 +36,17 @@
             {
                 id:20,
                 name:'tom',
-                grade : 85,
+                grade : 75,
                 gender :'male'
             }
         ]
+
+        let filtered = data.filter(ele =>{
+            if(ele.gender == 'male' && ele.grade >= 80){
+                return ele;
+            }
+        }) 
+        console.log(filtered)
     </script>
 </body>
 </html>

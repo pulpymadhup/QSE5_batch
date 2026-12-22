@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- printing only id in sorted order -->
+    <script>
+        let data = [
+            {
+                id:10,
+                name:'sam',
+                grade : 86,
+                gender :'male'
+            },
+            {
+                id:6,
+                name:'Max',
+                grade : 76,
+                gender :'female'
+            },
+            {
+                id:11,
+                name:'Harry',
+                grade : 96,
+                gender :'male'
+            },
+            {
+                id:18,
+                name:'Ginny',
+                grade : 36,
+                gender :'female'
+            },
+            {
+                id:20,
+                name:'tom',
+                grade : 75,
+                gender :'male'
+            }
+        ]
+
+        let filteredData = data.filter(ele=>{
+            if(ele.id<=10){
+                return ele;
+            }
+        })
+
+        let sorteddata = filteredData.sort((a,b)=> a.id-b.id).map(ele=>ele.id);
+        console.log(sorteddata);
+    </script>
+</body>
+</html>

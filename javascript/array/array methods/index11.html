@@ -41,13 +41,11 @@
             }
         ]
         let printInOrder = data.filter(ele=>{
-            let arr =[]
            if(ele.id <=10){
-            arr.push([ele.id])
-            return arr.sort((a,b) => a.i- b.id);
+            return ele.id;
            }
         })
-        console.log(printInOrder)
+        console.log(printInOrder.sort((a,b)=> a.id -b.id));
     </script>
 </body>
 </html>
