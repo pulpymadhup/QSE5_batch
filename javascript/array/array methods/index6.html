@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Filter() method -->
+     <script>
+        let a =[12,14,16,33,3];
+
+        // let x = a.filter((ele,ind,ref) =>{
+        //     console.log(ele,ind,ref)
+        //     return true
+        // })
+        // console.log(x)
+
+        let y =a.filter(ele =>{
+            if(ele%2==0) return ele;
+        })
+        console.log(y) // check condition and return elements of array
+
+        let z = a.filter(ele=>{
+            return ele>10
+        })
+        console.log(z) // check condition and return elements of array
+
+        let u = a.filter(ele=>{
+            return ele>100
+        })
+        console.log(u) //empty array
+     </script>
+</body>
+</html>

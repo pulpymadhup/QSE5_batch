@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- print id wise from 1-10 -->
+    <script>
+        let data = [
+            {
+                id:10,
+                name:'sam',
+                grade : 86,
+                gender :'male'
+            },
+            {
+                id:6,
+                name:'Max',
+                grade : 86,
+                gender :'female'
+            },
+            {
+                id:11,
+                name:'Harry',
+                grade : 86,
+                gender :'male'
+            },
+            {
+                id:18,
+                name:'Ginny',
+                grade : 36,
+                gender :'female'
+            },
+            {
+                id:20,
+                name:'tom',
+                grade : 85,
+                gender :'male'
+            }
+        ]
+        let printInOrder = data.filter(ele=>{
+            let arr =[]
+           if(ele.id <=10){
+            arr.push([ele.id])
+            return arr.sort((a,b) => a.i- b.id);
+           }
+        })
+        console.log(printInOrder)
+    </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- add rating property -->
+    <script>
+        let data = [
+            {
+                id:10,
+                name:'sam',
+                grade : 86,
+                gender :'male'
+            },
+            {
+                id:6,
+                name:'Max',
+                grade : 86,
+                gender :'female'
+            },
+            {
+                id:11,
+                name:'Harry',
+                grade : 86,
+                gender :'male'
+            },
+            {
+                id:18,
+                name:'Ginny',
+                grade : 36,
+                gender :'female'
+            },
+            {
+                id:20,
+                name:'tom',
+                grade : 85,
+                gender :'male'
+            }
+        ]
+
+        let ratings = data.filter(ele=>{
+            if(ele.grade > 90){
+                ele.rating = "P*"
+                return ele
+            } 
+            else if(ele.grade > 80){
+                ele.rating = "P1";
+                return ele;
+            }  
+            else if(ele.grade > 70){
+                ele.rating = "P2";
+                return ele;
+            } 
+            else{
+                ele.rating = "P3";
+                return ele;
+            }
+        })
+        console.log(ratings)
+    </script>
+</body>
+</html>
