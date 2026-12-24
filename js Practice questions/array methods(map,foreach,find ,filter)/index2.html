@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- A. forEach()
+13. Print the following information for every employee:
+Rahul works in IT department.
+Priya works in HR department.
+
+
+14. Calculate the total salary of female employees.
+15. Count how many employees belong to the IT department.
+B. filter()
+16. Find employees whose salary is between ₹30,000 and ₹50,000 (inclusive).
+17. Find all employees who are female and earn more than ₹40,000.
+18. Find employees who are either younger than 25 or earn more than ₹50,000.
+19. Filter employees who do not belong to the IT department.
+C. find()
+20. Find the first female employee who earns more than ₹40,000.
+21. Find the first employee who belongs to the Finance department.
+22. Find the employee whose age is exactly 30.
+D. map()
+23. Create a new array containing employee names in uppercase.
+
+Expected output:
+["RAHUL", "PRIYA", "AMIT", ...] -->
+    <script>
+
+        let employees = [
+            { id: 1, name: "Rahul", age: 25, gender: "male", salary: 30000, department: "IT" },
+            { id: 2, name: "Priya", age: 22, gender: "female", salary: 45000, department: "HR" },
+            { id: 3, name: "Amit", age: 28, gender: "male", salary: 50000, department: "IT" },
+            { id: 4, name: "Sneha", age: 24, gender: "female", salary: 35000, department: "Finance" },
+            { id: 5, name: "Karan", age: 30, gender: "male", salary: 60000, department: "IT" },
+            { id: 6, name: "Neha", age: 26, gender: "female", salary: 55000, department: "HR" },
+            { id: 7, name: "Rohit", age: 23, gender: "male", salary: 25000, department: "Finance" },
+            { id: 8, name: "Pooja", age: 29, gender: "female", salary: 40000, department: "IT" }
+        ];
+
+        // forEach() 
+
+        //         13. Print the following information for every employee:
+        //             Rahul works in IT department.
+        //             Priya works in HR department.
+
+        let result = employees.forEach(ele => {
+            con `${ele.name} works in ${ele.department} department.`;
+        })
+    </script>
+</body>
+
+</html>

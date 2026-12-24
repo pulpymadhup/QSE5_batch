@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- A. forEach()
+            1. Print the name of every employee.
+            2. Print the salary of every employee.
+            3. Print the names of employees whose gender is female.
+            4. Calculate the total salary of all employees using forEach().
+        B. filter()
+            5. Find all employees whose salary is greater than ₹40,000.
+            6. Filter all female employees.
+            7. Find employees who belong to the IT department.
+            8. Filter employees whose age is below 25.
+        C. find()
+            9. Find the employee whose ID is 5.
+            10. Find the employee named "Sneha".
+            11. Find the first employee whose salary is greater than ₹50,000.
+        D. map()
+            12. Create a new array containing only the names of all employees. -->
+    <script>
+        let employees = [
+            { id: 1, name: "Rahul", age: 25, gender: "male", salary: 30000, department: "IT" },
+            { id: 2, name: "Priya", age: 22, gender: "female", salary: 45000, department: "HR" },
+            { id: 3, name: "Amit", age: 28, gender: "male", salary: 50000, department: "IT" },
+            { id: 4, name: "Sneha", age: 24, gender: "female", salary: 35000, department: "Finance" },
+            { id: 5, name: "Karan", age: 30, gender: "male", salary: 60000, department: "IT" },
+            { id: 6, name: "Neha", age: 26, gender: "female", salary: 55000, department: "HR" },
+            { id: 7, name: "Rohit", age: 23, gender: "male", salary: 25000, department: "Finance" },
+            { id: 8, name: "Pooja", age: 29, gender: "female", salary: 40000, department: "IT" }
+        ];
+
+        // forEach  
+
+        employees.forEach(ele=>{
+            console.log(ele.name);
+        })
+
+        employees.forEach(ele=>{
+            console.log(ele.salary);
+        })
+
+        employees.forEach(ele=>{
+            if(ele.gender == 'female') console.log(ele.name);
+            
+        })
+
+        let totalSalary = 0;
+
+        employees.forEach(ele=>{
+            totalSalary+=ele.salary;
+        })
+
+        console.log(totalSalary);
+
+        // filter 
+        
+        let result = employees.filter(ele=>{
+            if(ele.salary>40000){
+                return ele ;
+            }
+        })
+
+        console.log(result);
+
+        let result1 = employees.filter(ele=>{
+            if(ele.gender == 'female'){
+                return ele ;
+            }
+        })
+
+        console.log(result1);
+
+        let result2 = employees.filter(ele=>{
+            if(ele.department == 'IT'){
+                return ele ;
+            }
+        })
+
+        console.log(result2);
+
+        let result3 = employees.filter(ele=>{
+            if(ele.age<25){
+                return ele ;
+            }
+        })
+
+        console.log(result3);
+
+        // find 
+
+        let found = employees.find(ele=>{
+            if(ele.id == 5) return ele
+        })
+
+        console.log(found)
+
+        let found1 = employees.find(ele=>{
+            if(ele.name = "Sneha") return ele
+        })
+
+        console.log(found1)
+
+        let found2 = employees.find(ele=>{
+            if(ele.salary > 50000) return ele
+        })
+
+        console.log(found2)
+
+        // map 
+
+        let newarr = employees.map(ele =>{
+            return ele.name;
+        })
+
+        console.log(newarr);
+    </script>
+</body>
+
+</html>

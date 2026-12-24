@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- reduce() method -->
+    <script>
+        let nums =  [12,3,5,2,4,6,10];
+        
+        let sumValue = nums.reduce((acc,ele,i)=>{
+            console.log(acc,ele);
+            return acc+ele;
+        },0);
+ 
+        let sumValue1 = nums.reduce((acc,ele,i)=>{
+            console.log(acc,ele);
+            return acc+ele;
+        },10);
+
+        let sumValue2 = nums.reduce((acc,ele,i)=>{
+            console.log(acc,ele);
+            return acc+ele;
+        });
+
+        console.log(sumValue);
+        console.log(sumValue1);
+        console.log(sumValue2);
+    </script>
+</body>
+</html>
