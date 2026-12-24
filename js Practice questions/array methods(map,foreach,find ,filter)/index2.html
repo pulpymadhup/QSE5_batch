@@ -50,8 +50,36 @@ Expected output:
         //             Priya works in HR department.
 
         let result = employees.forEach(ele => {
-            con `${ele.name} works in ${ele.department} department.`;
+            console.log (`${ele.name} works in ${ele.department} department.`);
         })
+
+        // 14. Calculate the total salary of female employees.
+
+        let sum = 0;
+
+        let result1 = employees.forEach(ele =>{
+            if(ele.gender == 'female'){
+                sum +=ele.salary;
+            }
+        })
+        console.log(sum);
+
+        // 15. Count how many employees belong to the IT department. 
+        let count = 0;
+        
+        let result2 = employees.forEach(ele=>{
+            if(ele.department == 'IT'){
+                count++;
+            }
+        })
+        console.log(count);
+
+        // B. filter()
+        // 16. Find employees whose salary is between ₹30,000 and ₹50,000 (inclusive).
+        
+        let filtered = employees.filter(ele => ele.salary>= 30000 && ele.salary<=50000 );
+        console.log(filtered);
+
     </script>
 </body>
 
