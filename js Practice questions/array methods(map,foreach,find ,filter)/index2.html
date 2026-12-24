@@ -80,6 +80,44 @@ Expected output:
         let filtered = employees.filter(ele => ele.salary>= 30000 && ele.salary<=50000 );
         console.log(filtered);
 
+        // 17. Find all employees who are female and earn more than ₹40,000.
+
+        let filtered1 = employees.filter(ele => ele.salary >40000 && ele.gender =='female');
+        console.log(filtered1);
+
+        // 18. Find employees who are either younger than 25 or earn more than ₹50,000.
+
+        let filtered2 = employees.filter(ele => ele.age <25 || ele.salary > 50000);
+        console.log(filtered2)
+
+        // 19. Filter employees who do not belong to the IT department.
+
+        let filtered3 = employees.filter(ele => ele.department != 'IT');
+        console.log(filtered3)
+
+        // C. find()
+        // 20. Find the first female employee who earns more than ₹40,000.
+
+        let found =  employees.find(ele=> ele.gender == 'female' && ele.salary >40000);
+
+        // 21. Find the first employee who belongs to the Finance department.
+
+        let found1 = employees.find(ele => ele.department == 'Finance');
+        console.log(found1);
+
+        // 22. Find the employee whose age is exactly 30.
+
+        let found2 = employees.find(ele =>ele.age == 30 );
+        console.log(found2);
+
+        // D. map()
+        // 23. Create a new array containing employee names in uppercase.
+
+        let map1 = employees.map(ele=>{
+           return  ele.name.toUpperCase()
+        })
+        console.log(map1)
+        
     </script>
 </body>
 
