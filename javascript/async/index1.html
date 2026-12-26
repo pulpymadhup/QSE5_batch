@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Asynchronous code waits insidde the web api 
+    <script>
+        let data = 10 ;
+        console.log('starts');
+        setTimeout(()=>{
+            console.log('I am executing after 2 secs! ')
+        },2000)
+
+        console.log('Ends')
+        console.log('Ends')
+        console.log('Ends')
+        console.log('Ends')
+        console.log('Ends')
+        console.log('Ends')
+        console.log('Ends')
+
+        setTimeout((course,id)=>{
+            console.log(`You have completed the ${course} of ${id} in 3 months.`);
+        },3000,'JS',1001);
+
+    </script>
+</body>
+</html>

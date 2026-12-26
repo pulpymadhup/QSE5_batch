@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- async function question -->
+    <script>
+        function newyear(){
+            console.log('New Year timer.')
+
+            let count = 10
+            let intervalCounter = setInterval(()=>{
+                console.log(count);
+                count--;
+                if(count==0){
+                    clearInterval(intervalCounter);
+                }
+            },1000)
+            
+        }
+        newyear();
+        setTimeout(()=>{
+                console.log('happy new year 2027');
+            },11000)
+            setTimeout(()=>{
+                console.log('welcome to 2027');
+            },12000)
+    </script>
+</body>
+</html>

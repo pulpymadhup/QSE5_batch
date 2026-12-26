@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // console.log('starts');
+         
+        // let intervalId = setInterval(()=>{
+        //     console.log('hello');
+        // },2000);
+
+        // console.log('ends');
+
+        // setTimeout() to end the setInterval 
+
+        // setTimeout(()=>{
+        //     clearInterval(intervalId);
+        // },6000) // clear interval is used to end the setinterval with given conditions 
+
+        // if else statement to end setInterval
+
+        let count = 0;
+        let countInterval = setInterval(()=>{
+            count++;
+            console.log(count);
+            if(count == 5 ){
+                clearInterval(countInterval)
+            }
+        },1000)
+
+    </script>
+</body>
+</html>

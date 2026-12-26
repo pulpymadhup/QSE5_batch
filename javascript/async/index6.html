@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- create an async stopwatch with start and stop feature  -->
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+    <script>
+        function stopWatch() {
+            let intervalCounter = null;
+            let count = 0
+            document.getElementById('start').onclick= ()=> {
+
+                if(intervalCounter !== null) return
+                
+                intervalCounter = setInterval(() => {
+                    console.log(count);
+                    count++;
+                    
+                }, 1000)
+            }
+            document.getElementById('stop').onclick =()=>{
+                clearInterval(intervalCounter);
+                count = 0;
+            }
+
+        }
+        stopWatch();
+    </script>
+</body>
+
+</html>

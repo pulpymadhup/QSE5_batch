@@ -50,25 +50,25 @@ Expected output:
         //             Priya works in HR department.
 
         let result = employees.forEach(ele => {
-            console.log (`${ele.name} works in ${ele.department} department.`);
+            console.log(`${ele.name} works in ${ele.department} department.`);
         })
 
         // 14. Calculate the total salary of female employees.
 
         let sum = 0;
 
-        let result1 = employees.forEach(ele =>{
-            if(ele.gender == 'female'){
-                sum +=ele.salary;
+        let result1 = employees.forEach(ele => {
+            if (ele.gender == 'female') {
+                sum += ele.salary;
             }
         })
         console.log(sum);
 
         // 15. Count how many employees belong to the IT department. 
         let count = 0;
-        
-        let result2 = employees.forEach(ele=>{
-            if(ele.department == 'IT'){
+
+        let result2 = employees.forEach(ele => {
+            if (ele.department == 'IT') {
                 count++;
             }
         })
@@ -76,18 +76,18 @@ Expected output:
 
         // B. filter()
         // 16. Find employees whose salary is between ₹30,000 and ₹50,000 (inclusive).
-        
-        let filtered = employees.filter(ele => ele.salary>= 30000 && ele.salary<=50000 );
+
+        let filtered = employees.filter(ele => ele.salary >= 30000 && ele.salary <= 50000);
         console.log(filtered);
 
         // 17. Find all employees who are female and earn more than ₹40,000.
 
-        let filtered1 = employees.filter(ele => ele.salary >40000 && ele.gender =='female');
+        let filtered1 = employees.filter(ele => ele.salary > 40000 && ele.gender == 'female');
         console.log(filtered1);
 
         // 18. Find employees who are either younger than 25 or earn more than ₹50,000.
 
-        let filtered2 = employees.filter(ele => ele.age <25 || ele.salary > 50000);
+        let filtered2 = employees.filter(ele => ele.age < 25 || ele.salary > 50000);
         console.log(filtered2)
 
         // 19. Filter employees who do not belong to the IT department.
@@ -98,7 +98,7 @@ Expected output:
         // C. find()
         // 20. Find the first female employee who earns more than ₹40,000.
 
-        let found =  employees.find(ele=> ele.gender == 'female' && ele.salary >40000);
+        let found = employees.find(ele => ele.gender == 'female' && ele.salary > 40000);
 
         // 21. Find the first employee who belongs to the Finance department.
 
@@ -107,17 +107,29 @@ Expected output:
 
         // 22. Find the employee whose age is exactly 30.
 
-        let found2 = employees.find(ele =>ele.age == 30 );
+        let found2 = employees.find(ele => ele.age == 30);
         console.log(found2);
 
         // D. map()
         // 23. Create a new array containing employee names in uppercase.
 
-        let map1 = employees.map(ele=>{
-           return  ele.name.toUpperCase()
+        let map1 = employees.map(ele => {
+            return ele.name.toUpperCase()
         })
         console.log(map1)
-        
+
+        // 24. Create a new array containing employee names and their annual salary.
+
+        // Expected output:
+        // [
+        //     { name: "Rahul", annualSalary: 360000 },
+        //     { name: "Priya", annualSalary: 540000 }
+        // ]
+
+        let map2 = employees.map(ele =>{
+            return {"name" : ${ele.name}}
+        })
+
     </script>
 </body>
 
