@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let p2 = new Promise((res, rej)=>{
+            console.log('p2 executor function');
+            res({id : 101 , name : 'Shubham'});
+            rej('Not Found -------')
+        })
+
+        p2.then((res)=> console.log(res)).catch((rej)=> console.log(rej)).finally(()=> console.log('I am setelled!'));
+
+        p2.then(data => `the name is ${data.name}`).then(res => console.log(res)).catch(err => console.log(err));
+
+        let p3 = new Promise((res,rej)=>{
+            res(4)
+        });
+
+        p3.then(data => data*2).then(res => res+2).then(din => din/10).then(a => console.log(a))
+
+
+    </script>
+</body>
+</html>

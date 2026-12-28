@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let p1 = new Promise((resolve,reject)=>{
+            console.log('p1 executes');
+        })
+        let p2 = new Promise((res, rej)=>{
+            console.log('p2 executes');
+        })
+        console.log(p1);
+        console.log(p2);
+        let p3 = new Promise((res,rej)=>{
+            console.log('p3 executor fn');
+            res('I am fulfilled');
+
+        })
+        console.log(p3);
+
+        let fetchData = true;
+        let numbersData = new Promise((res,rej)=>{
+            if(fetchData){
+                res([2,4,6,8,10])
+            }
+            else{
+                rej('Error')
+            }
+        })
+        console.log(numbersData)
+    </script>
+</body>
+</html>

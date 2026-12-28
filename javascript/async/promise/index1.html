@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- call back hell  / Pyramid of Doom -->
+    <script>
+        setTimeout(() => {
+            console.log('food Ordered!');
+            setTimeout(() => {
+                console.log('Order confirmed!');
+                setTimeout(() => {
+                    console.log('Preparing your order!');
+                    setTimeout(() => {
+                        console.log('Delivery person is on the way to collect your order');
+                        setTimeout(() => {
+                            console.log('Delivery person arrived at your location');
+                            setTimeout(() => {
+                                console.log('Order delivered!!');
+
+                            },2000)
+                        },5000)
+                    }, 4000)
+                }, 3000)
+
+            }, 2000)
+        }, 1000)
+    </script>
+</body>
+
+</html>
