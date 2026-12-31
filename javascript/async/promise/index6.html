@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Promise.allSettled  -->
+    <script>
+        let p1 = new Promise((res, rej) => {
+            setTimeout(() => {
+                res('Shubham');
+            }, 2000);
+        })
+
+        let p2 = new Promise((res, rej) => {
+            setTimeout(() => {
+                res('xyz');
+            }, 2000);
+        })
+
+        let p3 = new Promise((res, rej) => {
+            setTimeout(() => {
+                rej('abc');
+            }, 2000);
+        })
+
+        let promiseSettleAll = Promise.allSettled([p1,p2,p3]);
+
+        promiseSettleAll.then((data)=> console.log(data)).catch((err)=> console.log(err) );
+
+        let promiseAllSettledErr = Promise.allSettled([p1,p2]);
+        promiseAllSettledErr.then((data)=> console.log(data))
+    </script>    
+</body>
+
+</html>
